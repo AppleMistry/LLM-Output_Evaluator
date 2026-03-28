@@ -1,0 +1,21 @@
+id,task_type,customer_message
+1,billing,I was charged twice for my monthly subscription and need a refund.
+2,bug,The app crashes every time I try to upload a photo.
+3,feature_request,Please add dark mode. The bright screen hurts my eyes at night.
+4,account,I cannot log into my account even after resetting my password.
+5,shipping,"My order says delivered, but I never received the package."
+6,billing,Why did my invoice increase this month when I did not change my plan?
+7,bug,Search is taking forever to load and sometimes shows no results.
+8,account,"I want to change the email connected to my account, but I cannot find the setting."
+9,feature_request,Can you add Google Calendar integration for scheduling?
+10,shipping,My package arrived damaged and one item is missing.
+11,billing,"I canceled last week, so why was I charged again today?"
+12,bug,The save button freezes the page whenever I edit my profile.
+13,account,I got locked out after too many login attempts and now I do not know what to do.
+14,feature_request,It would be really helpful if I could export my data as a CSV file.
+15,shipping,How long does international shipping usually take? Mine has not updated in days.
+16,billing,I need a copy of my receipt for reimbursement.
+17,bug,Notifications are not showing up on my phone anymore.
+18,account,Can I merge two accounts that were created with different email addresses?
+19,feature_request,Please add a calendar view for tasks instead of only the list view.
+20,shipping,I entered the wrong shipping address. Can it still be changed before it ships?
